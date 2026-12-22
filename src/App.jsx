@@ -63,7 +63,7 @@ export default function App() {
           }
         >
           <Route
-            path="/"
+            path="/Pranav-Portfolio"
             element={<HomePage lens={lens} setLens={setLens} onOpenCertificate={openCert} />}
           />
           <Route
