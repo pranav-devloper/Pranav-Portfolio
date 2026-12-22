@@ -14,7 +14,7 @@ export default function NotFoundPage() {
         Head back to the homepage or choose any section from the navigation bar above.
       </p>
       <Link
-        to="/"
+        to="/Pranav-Portfolio"
         className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-[#07090D] font-display font-semibold text-sm hover:brightness-110 transition-all"
       >
         <ArrowLeft className="w-4 h-4" />
