@@ -142,7 +142,7 @@ export default function HomePage({ lens, setLens, onOpenCertificate }) {
             <SpotlightCard className="w-[300px] sm:w-[320px] shrink-0 p-5 text-center">
               <div className="w-[220px] h-[260px] mx-auto rounded-2xl overflow-hidden border border-accent bg-[#0B0E14] shadow-[0_18px_45px_-20px_rgba(var(--accent-rgb),0.55)] lens-transition">
                 <img
-                  src="/pranav-profile.jpg"
+                  src="https://res.cloudinary.com/jckkg4w5/image/upload/f_auto,q_auto/56101"
                   alt="Pranav Champaneri portrait"
                   width="220"
                   height="260"
