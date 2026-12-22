@@ -5,7 +5,7 @@ import { Menu, X } from 'lucide-react'
 import { LENSES } from '../data/portfolioData'
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Home', end: true },
+  { to: '/Pranav-Portfolio', label: 'Home', end: true },
   { to: '/about', label: 'About' },
   { to: '/skills', label: 'Skills' },
   { to: '/projects', label: 'Projects' },
